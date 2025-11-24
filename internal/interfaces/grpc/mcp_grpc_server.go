@@ -3,10 +3,10 @@ package grpc
 import (
 	"context"
 
-	mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
-	"github.com/vertikon/mcp-hulk/internal/interfaces/grpc/converters"
-	"github.com/vertikon/mcp-hulk/internal/services"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	mcpv1 "github.com/vertikon/mcp-pos-omni-link/api/generated/go/mcp/v1"
+	"github.com/vertikon/mcp-pos-omni-link/internal/interfaces/grpc/converters"
+	"github.com/vertikon/mcp-pos-omni-link/internal/services"
+	"github.com/vertikon/mcp-pos-omni-link/pkg/logger"
 	"go.uber.org/zap"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"

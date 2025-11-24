@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
+	"github.com/vertikon/mcp-pos-omni-link/internal/domain/entities"
+	"github.com/vertikon/mcp-pos-omni-link/internal/domain/repositories"
 )
 
 // MCPMemoryRepository implements an in-memory MCP repository

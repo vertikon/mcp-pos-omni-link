@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-pos-omni-link/pkg/logger"
 	"go.uber.org/zap"
 )
 

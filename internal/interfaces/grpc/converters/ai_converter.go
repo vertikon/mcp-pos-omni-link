@@ -1,8 +1,8 @@
 package converters
 
 import (
-	aiv1 "github.com/vertikon/mcp-hulk/api/generated/go/ai/v1"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
+	aiv1 "github.com/vertikon/mcp-pos-omni-link/api/generated/go/ai/v1"
+	"github.com/vertikon/mcp-pos-omni-link/internal/application/dtos"
 )
 
 // ToProtoChatRequest converts DTO to protobuf request

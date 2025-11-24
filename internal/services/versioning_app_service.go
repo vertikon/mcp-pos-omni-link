@@ -3,10 +3,10 @@ package services
 import (
 	"context"
 
-	"github.com/vertikon/mcp-hulk/internal/versioning/data"
-	"github.com/vertikon/mcp-hulk/internal/versioning/knowledge"
-	"github.com/vertikon/mcp-hulk/internal/versioning/models"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-pos-omni-link/internal/versioning/data"
+	"github.com/vertikon/mcp-pos-omni-link/internal/versioning/knowledge"
+	"github.com/vertikon/mcp-pos-omni-link/internal/versioning/models"
+	"github.com/vertikon/mcp-pos-omni-link/pkg/logger"
 	"go.uber.org/zap"
 )
 
